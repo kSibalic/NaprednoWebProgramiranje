@@ -1,0 +1,11 @@
+*.sqlite*
+.env
+/auth.json
+/node_modules
+/vendor
+/public/build
+/public/storage
+.phpunit.cache
+.DS_Store
+.idea
+.vscode
